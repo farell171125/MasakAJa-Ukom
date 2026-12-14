@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">MasakAja</string>
+    <string name="app_tagline">Panduan Memasak Terlengkap</string>
+    
+    <!-- Splash Screen -->
+    <string name="splash_loading">Memuat…</string>
+    
+    <!-- Auth - Login -->
+    <string name="login_title">Masuk</string>
+    <string name="login_subtitle">Selamat datang kembali!</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_forgot_password">Lupa Password?</string>
+    <string name="login_no_account">Belum punya akun?</string>
+    <string name="login_register_link">Daftar</string>
+    
+    <!-- Auth - Register -->
+    <string name="register_title">Daftar</string>
+    <string name="register_subtitle">Buat akun baru</string>
+    <string name="register_name_hint">Nama Lengkap</string>
+    <string name="register_email_hint">Email</string>
+    <string name="register_password_hint">Password</string>
+    <string name="register_confirm_password_hint">Konfirmasi Password</string>
+    <string name="register_button">Daftar</string>
+    <string name="register_has_account">Sudah punya akun?</string>
+    <string name="register_login_link">Masuk</string>
+    
+    <!-- Validation Messages -->
+    <string name="error_field_required">Field ini wajib diisi</string>
+    <string name="error_invalid_email">Format email tidak valid</string>
+    <string name="error_password_too_short">Password minimal 6 karakter</string>
+    <string name="error_password_mismatch">Password tidak cocok</string>
+    <string name="error_name_too_short">Nama minimal 3 karakter</string>
+    <string name="error_login_failed">Email atau password salah</string>
+    <string name="error_register_failed">Pendaftaran gagal</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">Beranda</string>
+    <string name="home_search_hint">Cari resep…</string>
+    <string name="home_featured">Resep Unggulan</string>
+    <string name="home_categories">Kategori</string>
+    <string name="home_popular">Resep Populer</string>
+    <string name="home_see_all">Lihat Semua</string>
+    
+    <!-- Categories -->
+    <string name="category_traditional">Makanan Tradisional</string>
+    <string name="category_fastfood">Makanan Cepat Saji</string>
+    <string name="category_drinks">Minuman</string>
+    <string name="category_dessert">Dessert</string>
+    
+    <!-- Recipe List -->
+    <string name="recipe_list_title">Daftar Resep</string>
+    <string name="search_results_title">Hasil Pencarian: %s</string>
+    <string name="recipe_time_format">%d menit</string>
+    <string name="recipe_serving_format">%d porsi</string>
+    
+    <!-- Difficulty Levels -->
+    <string name="difficulty_easy">Mudah</string>
+    <string name="difficulty_medium">Sedang</string>
+    <string name="difficulty_hard">Sulit</string>
+    
+    <!-- Recipe Detail -->
+    <string name="detail_ingredients">Bahan-bahan</string>
+    <string name="detail_steps">Langkah Memasak</string>
+    <string name="detail_step_format">Langkah %d</string>
+    <string name="detail_cooking_time">Waktu Memasak</string>
+    <string name="detail_servings">Porsi</string>
+    <string name="detail_difficulty">Tingkat Kesulitan</string>
+    
+    <!-- Favorites -->
+    <string name="favorites_title">Favorit</string>
+    <string name="favorites_empty">Belum ada resep favorit</string>
+    <string name="favorites_empty_subtitle">Tambahkan resep ke favorit dengan menekan ikon hati</string>
+    <string name="favorites_added">Ditambahkan ke favorit</string>
+    <string name="favorites_removed">Dihapus dari favorit</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_edit">Edit Profil</string>
+    <string name="profile_logout">Keluar</string>
+    <string name="profile_logout_confirm">Apakah Anda yakin ingin keluar?</string>
+    <string name="profile_logout_yes">Ya, Keluar</string>
+    <string name="profile_logout_no">Batal</string>
+    <string name="profile_my_recipes">Resep Saya</string>
+    <string name="profile_saved_recipes">Resep Tersimpan</string>
+    <string name="profile_settings">Pengaturan</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_recipes">Resep</string>
+    <string name="nav_favorites">Favorit</string>
+    <string name="nav_profile">Profil</string>
+    
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Edit</string>
+    <string name="share">Bagikan</string>
+    <string name="back">Kembali</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="loading">Memuat…</string>
+    <string name="no_data">Tidak ada data</string>
+    
+    <!-- Content Descriptions -->
+    <string name="cd_app_logo">Logo MasakAja</string>
+    <string name="cd_recipe_image">Gambar Resep</string>
+    <string name="cd_profile_image">Foto Profil</string>
+    <string name="cd_favorite_button">Tombol Favorit</string>
+    <string name="cd_back_button">Tombol Kembali</string>
+    <string name="cd_search_button">Tombol Cari</string>
+    <string name="cd_category_icon">Ikon Kategori</string>
+</resources>

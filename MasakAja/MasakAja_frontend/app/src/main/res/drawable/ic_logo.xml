@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60m-55,0a55,55 0,1 1,110 0a55,55 0,1 1,-110 0"/>
+    
+    <!-- Chef Hat -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M60,25c-8,0 -15,4 -18,10c-5,0 -10,5 -10,12c0,7 5,12 12,12h32c7,0 12,-5 12,-12c0,-7 -5,-12 -10,-12c-3,-6 -10,-10 -18,-10z"/>
+    
+    <!-- Chef Hat Band -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M40,55h40v6h-40z"/>
+    
+    <!-- Pot -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M35,65h50v25c0,5 -5,10 -10,10h-30c-5,0 -10,-5 -10,-10z"/>
+    
+    <!-- Pot Handles -->
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M30,70h-5c-3,0 -5,2 -5,5s2,5 5,5h5z"/>
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M90,70h5c3,0 5,2 5,5s-2,5 -5,5h-5z"/>
+    
+    <!-- Steam Lines -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M45,55c0,-5 3,-8 3,-12s-3,-7 -3,-12"
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"/>
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M60,55c0,-5 3,-8 3,-12s-3,-7 -3,-12"
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"/>
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M75,55c0,-5 3,-8 3,-12s-3,-7 -3,-12"
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"/>
+</vector>

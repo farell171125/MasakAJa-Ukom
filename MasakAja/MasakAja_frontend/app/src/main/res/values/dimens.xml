@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    
+    <!-- Padding -->
+    <dimen name="padding_screen">16dp</dimen>
+    <dimen name="padding_card">12dp</dimen>
+    <dimen name="padding_button">16dp</dimen>
+    
+    <!-- Margins -->
+    <dimen name="margin_screen">16dp</dimen>
+    <dimen name="margin_item">8dp</dimen>
+    <dimen name="margin_section">24dp</dimen>
+    
+    <!-- Corner Radius -->
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">12dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+    <dimen name="radius_circle">50dp</dimen>
+    
+    <!-- Elevation -->
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_lg">8dp</dimen>
+    
+    <!-- Icon Sizes -->
+    <dimen name="icon_sm">16dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="icon_xxl">64dp</dimen>
+    
+    <!-- Image Sizes -->
+    <dimen name="image_recipe_card">120dp</dimen>
+    <dimen name="image_recipe_detail">250dp</dimen>
+    <dimen name="image_category">80dp</dimen>
+    <dimen name="image_profile">100dp</dimen>
+    <dimen name="image_banner">180dp</dimen>
+    
+    <!-- Button Heights -->
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_height_sm">36dp</dimen>
+    
+    <!-- Input Heights -->
+    <dimen name="input_height">56dp</dimen>
+    
+    <!-- Card Sizes -->
+    <dimen name="card_recipe_width">160dp</dimen>
+    <dimen name="card_recipe_height">200dp</dimen>
+    <dimen name="card_featured_width">280dp</dimen>
+    <dimen name="card_featured_height">180dp</dimen>
+    <dimen name="card_category_size">100dp</dimen>
+    
+    <!-- Bottom Navigation -->
+    <dimen name="bottom_nav_height">56dp</dimen>
+    
+    <!-- Toolbar -->
+    <dimen name="toolbar_height">56dp</dimen>
+    
+    <!-- Search Bar -->
+    <dimen name="search_bar_height">48dp</dimen>
+    
+    <!-- Logo Sizes -->
+    <dimen name="logo_splash">120dp</dimen>
+    <dimen name="logo_auth">80dp</dimen>
+    
+    <!-- Text Sizes -->
+    <dimen name="text_headline1">32sp</dimen>
+    <dimen name="text_headline2">24sp</dimen>
+    <dimen name="text_title">20sp</dimen>
+    <dimen name="text_subtitle">16sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_small">10sp</dimen>
+</resources>

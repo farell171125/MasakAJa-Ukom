@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home Fragment -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.masakaja.ui.home.HomeFragment"
+        android:label="@string/home_title"
+        tools:layout="@layout/fragment_home">
+        
+        <action
+            android:id="@+id/action_home_to_detail"
+            app:destination="@id/recipeDetailFragment" />
+        
+        <action
+            android:id="@+id/action_home_to_recipeList"
+            app:destination="@id/recipeListFragment" />
+    </fragment>
+
+    <!-- Recipe List Fragment -->
+    <fragment
+        android:id="@+id/recipeListFragment"
+        android:name="com.example.masakaja.ui.recipe.RecipeListFragment"
+        android:label="@string/recipe_list_title"
+        tools:layout="@layout/fragment_recipe_list">
+        
+        <argument
+            android:name="categoryId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+
+        <argument
+            android:name="searchQuery"
+            app:argType="string"
+            android:defaultValue="" />
+
+        <argument
+            android:name="categoryName"
+            app:argType="string"
+            android:defaultValue="" />
+        
+        <action
+            android:id="@+id/action_recipeList_to_detail"
+            app:destination="@id/recipeDetailFragment" />
+    </fragment>
+
+    <!-- Recipe Detail Fragment -->
+    <fragment
+        android:id="@+id/recipeDetailFragment"
+        android:name="com.example.masakaja.ui.detail.RecipeDetailFragment"
+        android:label="@string/detail_ingredients"
+        tools:layout="@layout/fragment_recipe_detail">
+        
+        <argument
+            android:name="recipeId"
+            app:argType="integer" />
+    </fragment>
+
+    <!-- Favorite Fragment -->
+    <fragment
+        android:id="@+id/favoriteFragment"
+        android:name="com.example.masakaja.ui.favorite.FavoriteFragment"
+        android:label="@string/favorites_title"
+        tools:layout="@layout/fragment_favorite">
+        
+        <action
+            android:id="@+id/action_favorite_to_detail"
+            app:destination="@id/recipeDetailFragment" />
+    </fragment>
+
+    <!-- Profile Fragment -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.masakaja.ui.profile.ProfileFragment"
+        android:label="@string/profile_title"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>
